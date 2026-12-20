@@ -330,39 +330,42 @@ The following visualizations demonstrate the complete analytical workflow.
 
 ### 1. Exploratory Data Analysis
 
-![Customer Distributions](images/01_customer_distributions.png)
+[Customer Distributions](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/EDA_Distributions.png)
 
 ### 2. Correlation Analysis
 
-![Correlation Heatmap](images/02_correlation_heatmap.png)
+[Correlation Heatmap](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Correlation_heatmap.png)
 
 ### 3. Annual Income vs Spending Score
 
-![Income Spending Analysis](images/03_income_spending.png)
+[Income Spending Analysis](
+https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Income_spending.png
+)
 
 ### 4. Elbow Method
 
-![Elbow Method](images/04_elbow_method.png)
+[Elbow Method](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Elbow_method.png)
 
 ### 5. K-Means Customer Segmentation
 
-![K-Means Clustering](images/05_kmeans_clusters.png)
+[K-Means Clustering](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Kmeans_clusters.png)
 
 ### 6. Hierarchical Clustering Dendrogram
 
-![Hierarchical Dendrogram](images/06_hierarchical_dendrogram.png)
+[Hierarchical Dendrogram](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Hierarchical_dendrogram.png)
 
 ### 7. DBSCAN Customer Segmentation
 
-![DBSCAN Clustering](images/07_dbscan_clusters.png)
+[DBSCAN Clustering]()
 
 ### 8. PCA-Based Model Comparison
 
-![PCA Model Comparison](images/08_pca_model_comparison.png)
+[PCA Model Comparison](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Pca_model_comparison.png)
 
 ### 9. Model Evaluation Comparison
 
-![Model Evaluation](images/09_model_evaluation.png)
+[Model Evaluation](
+https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/fedb4fa5ee548ff14b2b0a6f2284e1827a03ed63/Model_evaluation.png)
 
 ---
 
