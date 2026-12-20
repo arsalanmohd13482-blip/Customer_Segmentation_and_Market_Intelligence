@@ -356,7 +356,7 @@ https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intell
 
 ### 7. DBSCAN Customer Segmentation
 
-[DBSCAN Clustering]()
+[DBSCAN Clustering](https://github.com/arsalanmohd13482-blip/Customer_Segmentation_and_Market_Intelligence/blob/63858077d5814b7f16a6af9f35f807bd771cbb56/DBSCAN_clusters.png)
 
 ### 8. PCA-Based Model Comparison
 
